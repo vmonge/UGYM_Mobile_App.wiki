@@ -1,0 +1,1 @@
+El estándar de programación a usar para el lenguajes C# y con el cual se va a basar la estructura del código de programación podrá ser visto por medio del link correspondiente a : https://docs.microsoft.com/es-es/dotnet/csharp/programming-guide/inside-a-program/coding-conventions#a-namecommenting-conventionsaconvenciones-de-los-comentarios .
